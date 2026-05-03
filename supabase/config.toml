@@ -1,0 +1,25 @@
+project_id = "lsdkogyopiglcealotpr"
+
+[functions.process-candidates]
+verify_jwt = false
+
+[functions.send-candidate-email]
+verify_jwt = false
+
+[functions.send-interview-invites]
+verify_jwt = false
+
+[functions.interview-turn]
+verify_jwt = false
+
+[functions.get-interview-context]
+verify_jwt = false
+
+[functions.log-violation]
+verify_jwt = false
+
+[functions.upload-recording]
+verify_jwt = false
+
+[functions.terminate-interview]
+verify_jwt = false
